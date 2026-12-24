@@ -3,22 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Susan Hogarth's Votes, 2026</title>
-<meta name="claude:search" content="A one-page voting record of an LNC regional representative's 2026 roll-call votes on the New Hampshire disaffiliation and the discipline of Austin Martin. Each vote links to its page in the minutes and to the moment in the meeting video, with what was said in the minutes before. Cream and navy editorial look with a cursor-following glow, a strip of vote beads and filters.">
-<meta name="description" content="Every 2026 LNC roll call Susan Hogarth cast on the New Hampshire disaffiliation and on Austin Martin, each linked to its page in the minutes and its moment in the meeting video.">
+<title>Susan Hogarth's LNC Votes, 2026</title>
+<meta name="claude:search" content="A one-page voting record of an LNC regional representative's 2026 votes: the New Hampshire disaffiliation, the discipline and trial of Austin Martin, and everything else. Each vote links to its page in the minutes, the moment in the meeting video or the email ballot. Cream and navy editorial look with a cursor-following glow, a strip of vote beads and filters.">
+<meta name="description" content="Susan Hogarth's recorded votes on the LNC in 2026: New Hampshire, Austin Martin and everything else, each linked to the minutes, the meeting video or the email ballot.">
 <link rel="canonical" href="https://sc-liberty-net.github.io/hogarth-votes/">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="How Susan Hogarth Voted on New Hampshire & Austin Martin">
-<meta property="og:title" content="How Susan Hogarth Voted on New Hampshire & Austin Martin">
-<meta property="og:description" content="Every 2026 LNC roll call Susan Hogarth cast on the New Hampshire disaffiliation and on Austin Martin, each linked to its page in the minutes and its moment in the meeting video.">
+<meta property="og:site_name" content="How Susan Hogarth Voted on the LNC">
+<meta property="og:title" content="How Susan Hogarth Voted on the LNC">
+<meta property="og:description" content="Susan Hogarth's recorded votes on the LNC in 2026: New Hampshire, Austin Martin and everything else, each linked to the minutes, the meeting video or the email ballot.">
 <meta property="og:url" content="https://sc-liberty-net.github.io/hogarth-votes/">
 <meta property="og:image" content="https://sc-liberty-net.github.io/hogarth-votes/preview.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="How Susan Hogarth Voted on New Hampshire & Austin Martin">
+<meta property="og:image:alt" content="How Susan Hogarth Voted on the LNC">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="How Susan Hogarth Voted on New Hampshire & Austin Martin">
-<meta name="twitter:description" content="Every 2026 LNC roll call Susan Hogarth cast on the New Hampshire disaffiliation and on Austin Martin, each linked to its page in the minutes and its moment in the meeting video.">
+<meta name="twitter:title" content="How Susan Hogarth Voted on the LNC">
+<meta name="twitter:description" content="Susan Hogarth's recorded votes on the LNC in 2026: New Hampshire, Austin Martin and everything else, each linked to the minutes, the meeting video or the email ballot.">
 <meta name="twitter:image" content="https://sc-liberty-net.github.io/hogarth-votes/preview.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -89,10 +89,14 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .v-no{--vc:#A3452F;--vt:#F5F1E8}
 .v-abstain{--vc:#D6CCB6;--vt:#13213C}
 .v-nota{--vc:#E2B13C;--vt:#13213C}
+.v-pick{--vc:#A3AFC4;--vt:#13213C}
+.v-alt{--vc:transparent;--vt:var(--ink)}
+.chip.v-alt{box-shadow:inset 0 0 0 1.5px var(--acc)}
 .hero .v-yes,.beads .v-yes{--vc:#F5F1E8;--vt:#13213C}
 :root[data-theme=dark] .v-yes{--vc:#F5F1E8;--vt:#13213C}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .v-yes{--vc:#F5F1E8;--vt:#13213C}}
 .bead{background:var(--vc)}
+.bead.v-alt{box-shadow:inset 0 0 0 2.5px var(--gold)}
 .chip{display:inline-flex;align-items:center;justify-content:center;min-width:4.6rem;border-radius:999px;padding:.28rem .7rem;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:var(--vc);color:var(--vt);white-space:nowrap}
 
 /* Controls */
@@ -158,10 +162,11 @@ cite{font-style:normal;font-size:.8rem;color:var(--muted)}
 footer{font-size:.8rem;color:var(--muted);text-align:center;padding-top:1rem}
 
 @media (max-width:640px){
-  summary{grid-template-columns:1.6rem minmax(0,1fr);padding:.8rem .8rem}
+  summary{grid-template-columns:2.1rem minmax(0,1fr);padding:.8rem .8rem}
   summary .chip{grid-column:2;justify-self:start}
-  .body{padding:0 .8rem 1rem 2.4rem}
+  .body{padding:0 .8rem 1rem 2.9rem}
   .bar{border-radius:1.2rem}
+  .seg{border-radius:1rem}
 }
 @media (prefers-reduced-motion:no-preference){
   .hero .core>*{animation:rise 1s var(--ease) both}
@@ -179,19 +184,21 @@ footer{font-size:.8rem;color:var(--muted);text-align:center;padding-top:1rem}
   <header class="shell hero" id="top">
     <div class="core">
       <div class="spot" aria-hidden="true"></div>
-      <span class="eyebrow">LNC Roll Calls · 2026</span>
-      <h1>How Susan Hogarth Voted on New Hampshire &amp; Austin Martin</h1>
-      <p class="lede">Hogarth has represented Region 5 on the Libertarian National Committee since the May 2026 convention, with Travis Bost as her alternate. She voted <b>against disaffiliating</b> the New Hampshire party and <b>never voted for either group</b> that sought to replace it. On Austin Martin she voted for nearly every step of his discipline, with <b>one no</b> on a charge and <b>one abstention</b>, which she said came from a split with her alternate.</p>
+      <span class="eyebrow">LNC Votes · 2026</span>
+      <h1>How Susan Hogarth Voted on the LNC</h1>
+      <p class="lede">Hogarth represented Region 5 on the Libertarian National Committee from the May 2026 convention until December, when, <a href="https://groups.google.com/g/lnc-public/c/0YI_zhB2Zrk" target="_blank" rel="noopener">by her account</a>, the region’s state chairs voted 4–2 to remove her. She voted <b>against disaffiliating</b> the New Hampshire party and never voted for either group that sought to replace it. She voted to find Austin Martin <b>guilty on all four charges</b>, then voted <b>against removing him from office</b>.</p>
       <div class="tiles" role="group" aria-label="Her votes by answer; choose one to filter">
-        <button class="tile" data-v="all" aria-pressed="false"><span class="num" id="n-all">0</span><span class="label">Roll calls counted</span></button>
+        <button class="tile" data-v="all" aria-pressed="false"><span class="num" id="n-all">0</span><span class="label">Votes listed</span></button>
         <button class="tile" data-v="yes" aria-pressed="false"><span class="num" id="n-yes">0</span><span class="label"><span class="dot" style="background:#F5F1E8"></span>Yes</span></button>
         <button class="tile" data-v="no" aria-pressed="false"><span class="num" id="n-no">0</span><span class="label"><span class="dot" style="background:#A3452F"></span>No</span></button>
         <button class="tile" data-v="abstain" aria-pressed="false"><span class="num" id="n-abstain">0</span><span class="label"><span class="dot" style="background:#D6CCB6"></span>Abstain</span></button>
         <button class="tile" data-v="nota" aria-pressed="false"><span class="num" id="n-nota">0</span><span class="label"><span class="dot" style="background:#E2B13C"></span>None of the above</span></button>
+        <button class="tile" data-v="pick" aria-pressed="false"><span class="num" id="n-pick">0</span><span class="label"><span class="dot" style="background:#A3AFC4"></span>Named a candidate</span></button>
+        <button class="tile" data-v="alt" aria-pressed="false"><span class="num" id="n-alt">0</span><span class="label"><span class="dot" style="box-shadow:inset 0 0 0 2px #E2B13C"></span>Cast by her alternate</span></button>
       </div>
       <div class="strip">
         <div class="beads" id="beads" aria-label="Every vote in order; choose one to open it"></div>
-        <p class="cap">Each bead is one roll call, in order from May to October. Point at one to read it; choose it to jump there.</p>
+        <p class="cap">Each bead is one vote, in order from May to December, with the email ballots last. Point at one to read it; choose it to jump there.</p>
       </div>
     </div>
   </header>
@@ -199,8 +206,8 @@ footer{font-size:.8rem;color:var(--muted);text-align:center;padding-top:1rem}
   <section class="shell reveal" aria-labelledby="h-words">
     <div class="core glow">
       <span class="eyebrow">In Her Own Words</span>
-      <h2 id="h-words">She explained her vote only twice</h2>
-      <p>In five meetings of recordings, Hogarth gave a reason for her vote on these items only twice. Everything else was a bare yes, no or abstain.</p>
+      <h2 id="h-words">She rarely explained her votes</h2>
+      <p>On New Hampshire and Martin, Hogarth gave a reason for her vote only twice in the recordings from May to October. These are lines she spoke before or during votes on this page.</p>
       <div class="words" id="words"></div>
     </div>
   </section>
@@ -210,8 +217,9 @@ footer{font-size:.8rem;color:var(--muted);text-align:center;padding-top:1rem}
       <button data-t="all" aria-pressed="true">All<span class="n" id="c-all"></span></button>
       <button data-t="nh" aria-pressed="false">New Hampshire<span class="n" id="c-nh"></span></button>
       <button data-t="martin" aria-pressed="false">Austin Martin<span class="n" id="c-martin"></span></button>
+      <button data-t="other" aria-pressed="false">Everything Else<span class="n" id="c-other"></span></button>
     </div>
-    <input id="q" type="search" placeholder="Search motions and remarks" aria-label="Search motions and remarks">
+    <input id="q" type="search" placeholder="Search votes" aria-label="Search motions and remarks">
     <span class="count" aria-live="polite"><b id="shown">0</b> shown</span>
   </div>
 
@@ -226,8 +234,10 @@ footer{font-size:.8rem;color:var(--muted);text-align:center;padding-top:1rem}
           <h3>Minutes</h3>
           <ul>
             <li><a href="https://lp.org/wp-content/uploads/LNC-PostConvention_2026-05-25-V3-FINAL.pdf" target="_blank" rel="noopener">May 25, 2026, post-convention meeting</a> (final)</li>
+            <li><a href="https://lp.org/wp-content/uploads/LNC-Minutes_2026-06-07-V2-FINAL.pdf" target="_blank" rel="noopener">June 7, 2026</a> (final)</li>
             <li><a href="https://lp.org/wp-content/uploads/LNC-Minutes_2026-07-05-V2-FINAL.pdf" target="_blank" rel="noopener">July 5, 2026</a> (final)</li>
             <li><a href="https://lp.org/wp-content/uploads/LNC-Minutes_2026-08-02-V2-FINAL.pdf" target="_blank" rel="noopener">August 2, 2026</a> (final)</li>
+            <li><a href="https://groups.google.com/group/lnc-public/attach/1bd1431faaf66/LNC-Minutes_2026-08-22-DRAFT-V1.pdf?part=0.1&amp;view=1" target="_blank" rel="noopener">August 22, 2026</a> (draft, from the LNC public list)</li>
             <li><a href="https://groups.google.com/group/lnc-public/attach/6802a5a5fa93/LNC-Minutes_2026-09-13-DRAFT-V1.pdf?part=0.1&amp;view=1" target="_blank" rel="noopener">September 13, 2026</a> (draft, from the LNC public list)</li>
             <li><a href="https://groups.google.com/group/lnc-public/attach/7f813164e7e4f/LNC-Minutes_2026-10-20-DRAFT-V1.pdf?part=0.2&amp;view=1" target="_blank" rel="noopener">October 20, 2026</a> (draft, from the LNC public list)</li>
           </ul>
@@ -236,12 +246,18 @@ footer{font-size:.8rem;color:var(--muted);text-align:center;padding-top:1rem}
           <h3>Meeting videos</h3>
           <ul>
             <li><a href="https://www.youtube.com/watch?v=Z5243hPd-EQ" target="_blank" rel="noopener">May 25, 2026</a></li>
+            <li><a href="https://www.youtube.com/watch?v=TYLNjZq8q4M" target="_blank" rel="noopener">June 7, 2026</a></li>
             <li><a href="https://www.youtube.com/watch?v=lc8kB27IL9g" target="_blank" rel="noopener">July 5, 2026</a></li>
             <li><a href="https://www.youtube.com/watch?v=cxMhAXYyubs" target="_blank" rel="noopener">August 2, 2026</a></li>
+            <li><a href="https://www.youtube.com/watch?v=hFUxRLQ3uq4" target="_blank" rel="noopener">August 22, 2026</a></li>
             <li><a href="https://www.youtube.com/watch?v=Dag8jinWK_k" target="_blank" rel="noopener">September 13, 2026</a></li>
             <li><a href="https://www.youtube.com/watch?v=OQlQ41f9XiM" target="_blank" rel="noopener">October 20, 2026</a></li>
+            <li><a href="https://www.youtube.com/watch?v=hPwsE3n_qKw" target="_blank" rel="noopener">November 21, 2026</a></li>
+            <li><a href="https://www.youtube.com/watch?v=nojaxaG8-ns" target="_blank" rel="noopener">December 1, 2026</a></li>
+            <li><a href="https://www.youtube.com/watch?v=AYs_hcOcZi4" target="_blank" rel="noopener">December 5, 2026</a></li>
+            <li><a href="https://www.youtube.com/watch?v=ai0u1xbjYws" target="_blank" rel="noopener">December 6, 2026</a></li>
           </ul>
-          <p class="small" style="margin-top:.6rem">All five are the Libertarian Party's own uploads. Times link to the start of the caption passage that holds the vote, so the answer comes within about a minute.</p>
+          <p class="small" style="margin-top:.6rem">Times link to the start of the caption passage that holds the vote, so the answer comes within about a minute.</p>
         </div>
         <div>
           <h3>The cases behind the votes</h3>
@@ -249,18 +265,20 @@ footer{font-size:.8rem;color:var(--muted);text-align:center;padding-top:1rem}
             <li><a href="https://lpedia.org/wiki/New_Hampshire_Disaffiliation_2026" target="_blank" rel="noopener">New Hampshire Disaffiliation 2026</a> (LPedia)</li>
             <li><a href="https://lpedia.org/wiki/In_re:_Revocation_of_Affiliate_Status_of_the_Libertarian_Party_of_New_Hampshire" target="_blank" rel="noopener">The Judicial Committee appeal record</a> (LPedia)</li>
             <li><a href="https://groups.google.com/group/lnc-public/attach/4e27af2baa4b0/SIC_Report_-_Final.pdf?part=0.1&amp;view=1" target="_blank" rel="noopener">Special Investigatory Committee final report on Martin</a></li>
+            <li><a href="https://groups.google.com/g/lnc-public/c/0YI_zhB2Zrk" target="_blank" rel="noopener">Hogarth’s statement on her removal</a> (December 13)</li>
             <li><a href="https://drugsforrobots.github.io/austin-martin-nh-hawaii/" target="_blank" rel="noopener">Austin Martin, New Hampshire &amp; Hawaii</a></li>
             <li><a href="https://drugsforrobots.github.io/jc-2026-vote/" target="_blank" rel="noopener">The 2026 Judicial Committee Vote</a></li>
           </ul>
         </div>
       </div>
       <div class="inf" style="display:grid;gap:.5rem">
-        <p><b>How this was counted.</b> Every 2026 roll call with a row for Hogarth and her alternate was read from the minutes and checked against the PDF. Each table's totals agree with the reading, and wherever her answer can be heard in the recording, it matches. Voice votes, which record no names, are left out.</p>
-        <p><b>Quotes</b> come from the videos' automatic captions and are given as the captions have them, so they keep the speakers' false starts. Lines marked as a reading are the page's interpretation, not the record. The minutes of the November 21 trial meeting were not yet published when this was compiled.</p>
+        <p><b>How this was counted.</b> Through October, every roll call with a row for Hogarth and her alternate was read from the minutes, and wherever her answer can be heard in the recording, it matches. Votes the minutes mark as cast by her alternate, Travis Bost, are shown but not counted as hers. Voice votes, which record no names, are left out.</p>
+        <p><b>From captions.</b> No minutes were found for November 21 to December 6, so those votes come from the videos’ automatic captions, which garble names (“Ms. Garth,” “Miss O’Garth”). Check them against the minutes when those are published.</p>
+        <p><b>Quotes</b> are given as the captions have them, so they keep the speakers’ false starts and the captions’ mistakes.</p>
       </div>
     </div>
   </section>
-  <footer>Compiled December 2026 from the LNC's published minutes and meeting videos.</footer>
+  <footer>Compiled December 2026 from the LNC's minutes, meeting videos and public email list.</footer>
 </main>
 <div class="tip" id="tip" role="tooltip"></div>
 
@@ -268,16 +286,25 @@ footer{font-size:.8rem;color:var(--muted);text-align:center;padding-top:1rem}
 {
 const MIN={
   '0525':'https://lp.org/wp-content/uploads/LNC-PostConvention_2026-05-25-V3-FINAL.pdf#page=',
+  '0607':'https://lp.org/wp-content/uploads/LNC-Minutes_2026-06-07-V2-FINAL.pdf#page=',
+  '0822':'https://groups.google.com/group/lnc-public/attach/1bd1431faaf66/LNC-Minutes_2026-08-22-DRAFT-V1.pdf?part=0.1&view=1#page=',
   '0705':'https://lp.org/wp-content/uploads/LNC-Minutes_2026-07-05-V2-FINAL.pdf#page=',
   '0802':'https://lp.org/wp-content/uploads/LNC-Minutes_2026-08-02-V2-FINAL.pdf#page=',
   '0913':'https://groups.google.com/group/lnc-public/attach/6802a5a5fa93/LNC-Minutes_2026-09-13-DRAFT-V1.pdf?part=0.1&view=1#page=',
   '1020':'https://groups.google.com/group/lnc-public/attach/7f813164e7e4f/LNC-Minutes_2026-10-20-DRAFT-V1.pdf?part=0.2&view=1#page='};
 const MEET=[
   {id:'0525',when:'May 25',what:'Post-convention meeting, Grand Rapids',vid:'Z5243hPd-EQ',draft:false,note:'Her first meeting as Region 5 Representative.'},
-  {id:'0705',when:'July 5',what:'Special monthly meeting, by video',vid:'lc8kB27IL9g',draft:false,note:'The Judicial Committee’s rules, adopted while New Hampshire’s appeal of its disaffiliation was pending, and the first try at changing the affiliate rule.'},
-  {id:'0802',when:'August 2',what:'Special monthly meeting, by video',vid:'cxMhAXYyubs',draft:false,note:'Martin removed from the meeting; the affiliate-petition rule changed.'},
-  {id:'0913',when:'September 13',what:'Special monthly meeting, by video',vid:'Dag8jinWK_k',draft:true,note:'The investigating committee on Martin set up, and a new New Hampshire affiliate chosen, twice.'},
-  {id:'1020',when:'October 20',what:'Special meeting on the investigating committee’s report',vid:'OQlQ41f9XiM',draft:true,note:'Each charge against Martin voted on in turn, then his suspension pending trial.'}];
+  {id:'0607',when:'June 7',what:'Special monthly meeting, by video',vid:'TYLNjZq8q4M',draft:false,note:'Ballot-access money and what to do with the convention’s paper ballots.'},
+  {id:'0705',when:'July 5',what:'Special monthly meeting, by video',vid:'lc8kB27IL9g',draft:false,note:'A long agenda: two resolutions, where to meet next, alternates, committees, the Judicial Committee’s rules while New Hampshire’s appeal was pending, and the first try at changing the affiliate rule.'},
+  {id:'0802',when:'August 2',what:'Special monthly meeting, by video',vid:'cxMhAXYyubs',draft:false,note:'Martin removed from the meeting; the affiliate-petition rule changed; $80,000 for legal costs.'},
+  {id:'0822',when:'August 22',what:'Special monthly meeting, by video',vid:'hFUxRLQ3uq4',draft:true,note:'Mostly appointments, where members named the candidates they wanted.'},
+  {id:'0913',when:'September 13',what:'Special monthly meeting, by video',vid:'Dag8jinWK_k',draft:true,note:'The investigating committee on Martin set up, a new New Hampshire affiliate chosen, twice, and her own motion to publish the data breach documents.'},
+  {id:'1020',when:'October 20',what:'Special meeting on the investigating committee’s report',vid:'OQlQ41f9XiM',draft:true,note:'Each charge against Martin voted on in turn, then his suspension pending trial.'},
+  {id:'1121',when:'November 21',what:'Trial meeting, by video',vid:'hPwsE3n_qKw',cap:true,note:'Meant to be Martin’s trial. It was spent on his objections, and the trial was put off to December 1.'},
+  {id:'1201',when:'December 1',what:'Trial of Austin Martin, by video',vid:'nojaxaG8-ns',cap:true,note:'Found guilty on all four charges and removed as Region 1 Representative.'},
+  {id:'1205',when:'December 5',what:'Budget meeting, El Paso, first day',vid:'AYs_hcOcZi4',cap:true,note:'Her proposal for a $500-per-member fundraising line in the budget lost on a voice vote, so it is not counted here.'},
+  {id:'1206',when:'December 6',what:'Budget meeting, El Paso, second day',vid:'ai0u1xbjYws',cap:true,note:'Her last meeting as Region 5 Representative.'},
+  {id:'mail',when:'By Email',what:'Email ballots, August to November',note:'The board also votes by email over a week. These are the ballots found with a vote for Region 5.'}];
 // [meeting, topic, motion, result, her vote, minutes page, video time, context, quotes [speaker, time, words, hers?]]
 const V=[
  ['0525','nh','Disaffiliate the Libertarian Party of New Hampshire','Passed 15-2-1','no',9,'0:58:25','Shaw’s amendment to investigate first failed on a voice vote. The only arguments against disaffiliating were about procedure: Shaw wanted an investigation, Martin raised due process and the risk of a lawsuit, and Coffell wanted a written report. Hogarth did not speak, and her name can’t be made out in the roll call; the minutes record her no. Only Shaw voted no with her.',
@@ -347,28 +374,119 @@ const V=[
   [['Steven Nekhaila','2:21:51','give the board some peace.']]],
  ['1020','martin','Name Griffiths and McGee as trial managers','Passed 14-1-3','yes',29,'2:35:40','',[]],
  ['1020','martin','Adopt the investigating committee’s final report','Passed 16-2-0','yes',30,'2:41:58','',
-  [['Austin Martin','2:38:49','the appendix is a embarrassing nightmare.']]]
+  [['Austin Martin','2:38:49','the appendix is a embarrassing nightmare.']]],
+ ["0525", "other", "Fill the vacant at-large seat: Longstreth or D’Orazio", "Longstreth elected 9-6-2", "pick", 8, "0:40:49", "The roll call itself is garbled in the captions; the link goes to the announced result.", [], {"tag": "Appointments", "pick": "Longstreth", "at": "Result"}],
+ ["0607", "other", "Add $82,000 for ballot access, with $44,000 set aside for Massachusetts and $5,000 for Maryland", "Passed 14-3-1", "yes", 8, "2:41:04", "She got Maryland, one of her region’s states, written into the motion. Her answer in the roll call can’t be heard in the captions; the minutes record her yes.", [["Susan Hogarth", "2:35:43", "to encumber 5,000 for the Maryland petition drive.", 1]], {"tag": "Money"}],
+ ["0607", "other", "Change the rule that electronic meetings are special meetings (Policy Manual 1.02.7)", "Failed 7-10-1", "no", 9, "2:59:10", "Her answer can’t be heard in the captions; the minutes record her no.", [], {"tag": "Rules"}],
+ ["0607", "other", "Amendment: keep the convention’s paper ballots until 30 days after its minutes are approved and posted", "Passed 15-1-2", "yes", 10, "3:14:59", "", [], {"tag": "Records"}],
+ ["0607", "other", "Dispose of the 2026 convention’s paper ballots, as amended", "Passed 15-2-1", "yes", 11, "3:19:23", "", [], {"tag": "Records"}],
+ ["0705", "other", "Resolution on tribal and Hawaiian sovereignty", "Passed 18-0-0", "yes", 10, "1:09:37", "", [], {"tag": "Resolutions"}],
+ ["0705", "other", "Resolution against warrantless dragnet surveillance", "Passed 17-1-0", "yes", 12, "1:23:16", "Martin moved it.", [], {"tag": "Resolutions"}],
+ ["0705", "other", "Feintech’s substitute: meet in October and pair the meeting with a Kentucky campaign event", "Failed 2-14-2", "no", 14, "1:41:12", "She argued against it: a budget meeting mattered more, and a joint fundraiser for a candidate and the party would not work.", [["Susan Hogarth", "1:31:41", "I do think a budget meeting is vital.", 1], ["Susan Hogarth", "1:31:41", "I don't think an LNC meeting is very exciting press for supporting a candidate.", 1]], {"tag": "Meetings"}],
+ ["0705", "other", "Hold the next in-person meeting in El Paso, December 4–6", "Passed 14-1-3", "yes", 14, "1:43:20", "", [], {"tag": "Meetings"}],
+ ["0705", "other", "Raise the 2026 meetings budget from $0 to $5,000", "Passed 14-3-1", "yes", 15, "2:00:15", "", [["Susan Hogarth", "2:00:15", "I'll drink Joe's coffee. Yes.", 1]], {"tag": "Money"}],
+ ["0705", "other", "Bost’s amendment to the rule on when alternates may take part", "Failed 3-11-4", "alt", 21, "3:25:05", "It was his own amendment.", [], {"tag": "Rules", "ans": "Yes"}],
+ ["0705", "other", "Let alternates take part only when their representative is absent or cedes the floor", "Passed 13-2-3", "alt", 22, "3:28:14", "The rule limits alternates like him.", [], {"tag": "Rules", "ans": "No"}],
+ ["0705", "other", "Let LNC members observe Litigation Committee meetings", "Failed 4-11-3", "yes", 24, "4:04:19", "The chair moved it. She was one of four in favor.", [], {"tag": "Open Records"}],
+ ["0705", "other", "Create a temporary committee to reconcile the records and Policy Manual", "Passed 11-0-6", "yes", 26, "4:17:15", "Martin’s motion.", [], {"tag": "Records"}],
+ ["0705", "other", "Eliminate the Financial Standards Committee", "Passed 12-1-5", "yes", 27, "4:35:27", "She gave her reason in the roll call, without naming the former chair she meant.", [["Susan Hogarth", "4:35:27", "since we no longer have an incompetent thief as a chair, definitely yes.", 1]], {"tag": "Rules"}],
+ ["0705", "other", "Let the chair block people from the “Contact the LNC” form", "Failed 7-8-2", "no", 28, "4:57:45", "It failed by one vote.", [], {"tag": "Rules"}],
+ ["0802", "other", "Split $80,000 of legal money: $40,000 for New Mexico, $40,000 for possible action against former chair Angela McArdle", "Passed 13-3-2", "yes", 11, "2:58:58", "", [], {"tag": "Money"}],
+ ["0802", "other", "Vote on the two $40,000 items separately", "Failed 6-10-2", "yes", 12, "3:04:23", "", [], {"tag": "Money"}],
+ ["0802", "other", "Add the $80,000 to the 2026 legal budget", "Passed 13-2-3", "no", 13, "3:07:28", "After the two items could not be split, she voted against the whole. Only Flores voted no with her.", [], {"tag": "Money"}],
+ ["0822", "other", "Convention Oversight Committee: three LNC members", "Flores, Robson and McGee elected", "pick", 6, "0:13:57", "All three of her choices won.", [], {"tag": "Appointments", "pick": "Robson, Flores and McGee"}],
+ ["0822", "other", "Convention Oversight Committee: members from outside the LNC", "Darr, Seebeck, Patrick and Kosin elected", "pick", 7, "0:40:40", "Two of her five choices won, Darr and Kosin. She had nominated Kosin.", [], {"tag": "Appointments", "pick": "Lerol, Darr, Bennett, Kosin and Larkin"}],
+ ["0822", "other", "Chair of the Convention Oversight Committee", "Paul Darr elected", "pick", 8, "0:53:00", "", [], {"tag": "Appointments", "pick": "Paul Darr"}],
+ ["0822", "other", "Audit Committee, first ballot", "Lerol and Maffei tied, 8 each", "pick", 9, "1:01:38", "She had nominated Travis Lerol.", [], {"tag": "Appointments", "pick": "Travis Lerol"}],
+ ["0822", "other", "Audit Committee, runoff", "Alexa Maffei elected", "pick", 10, "1:05:55", "", [], {"tag": "Appointments", "pick": "Travis Lerol"}],
+ ["0822", "other", "Move the monthly meetings to the second Sunday", "Passed 16-0-1", "yes", 11, "1:14:26", "", [], {"tag": "Meetings"}],
+ ["0913", "other", "Strike Martin’s resolution on Freemasonry from the agenda", "Passed 14-3-1", "alt", 7, "0:21:30", "She handed him this vote.", [["Susan Hogarth", "0:21:30", "my alternate, the region five alternate has requested this vote.", 1]], {"tag": "Agenda", "ans": "Yes"}],
+ ["0913", "other", "Adopt the agenda", "Passed 17-1-0", "yes", 7, "0:24:51", "Her own motion.", [], {"tag": "Agenda"}],
+ ["0913", "other", "Give up to $10,000 each to the Shelby, Shillings and Kissick campaigns", "Passed 13-1-3", "yes", 11, "1:29:13", "The table adds up to 13-1-3; the minutes’ result line says 13-1-0.", [], {"tag": "Money"}],
+ ["0913", "other", "Feintech: put off the Agility PR contract until the El Paso meeting", "Failed 2-14-1", "no", 12, "1:42:56", "", [], {"tag": "Money"}],
+ ["0913", "other", "Robson’s amendment: authorize the Agility PR spending and let the executive director sign", "Passed 14-1-2", "yes", 13, "1:45:05", "", [], {"tag": "Money"}],
+ ["0913", "other", "Move $6,500 in the budget for Agility PR", "Passed 14-2-1", "yes", 14, "1:48:14", "", [], {"tag": "Money"}],
+ ["0913", "other", "Feintech: answer the FEC’s settlement with a $0 counter-offer", "Failed 2-15-0", "no", 15, "2:06:21", "", [], {"tag": "FEC"}],
+ ["0913", "other", "Accept the FEC settlement", "Passed 16-1-0", "yes", 16, "2:07:26", "", [], {"tag": "FEC"}],
+ ["0913", "other", "Cut the Jeremy Todd campaign money from $5,000 to $2,000 in matching funds", "Passed 13-0-4", "yes", 23, "3:45:46", "", [], {"tag": "Money"}],
+ ["0913", "other", "Spend up to $2,000 on the Todd event in Kentucky", "Passed 11-2-5", "yes", 24, "3:51:10", "", [], {"tag": "Money"}],
+ ["0913", "other", "Hogarth’s motion: publish the documents on the January 2026 data breach", "Passed 16-0-1", "yes", 25, "3:53:15", "Asked to speak to her motion, she used four words.", [["Susan Hogarth", "3:53:15", "We should do it.", 1]], {"tag": "Open Records"}],
+ ["0913", "other", "Feintech’s substitute: require four in-person regular meetings a year", "Failed 2-14-1", "no", 27, "4:04:04", "", [], {"tag": "Meetings"}],
+ ["0913", "other", "Feintech: five more minutes on the meetings rule", "Failed 9-8-0 (two-thirds needed)", "no", 28, "4:08:19", "", [], {"tag": "Meetings"}],
+ ["0913", "other", "Count the monthly online meetings as regular meetings", "Failed 4-10-3", "no", 29, "4:11:27", "", [], {"tag": "Meetings"}],
+ ["0913", "other", "Adjourn, before the New Hampshire vote was reopened", "Failed 2-14-1", "no", 30, "4:16:45", "", [], {"tag": "Meetings"}],
+ ["0913", "other", "Adjourn, late in the evening", "Passed 9-7-1", "no", 33, "4:38:24", "", [], {"tag": "Meetings"}],
+ ["1020", "other", "Adopt the agenda", "Passed 16-2-0", "yes", 8, "0:21:51", "", [], {"tag": "Agenda"}],
+ ["1020", "other", "Make Rich Bowen Assistant Treasurer", "Passed 14-1-3", "yes", 8, "0:28:04", "", [], {"tag": "Appointments"}],
+ ["1121", "martin", "Martin’s appeal: can the board discipline a region’s representative?", "Chair upheld 15-2-1", "abstain", null, "0:15:04", "The same question she had abstained on in October.", [], {}],
+ ["1121", "martin", "Feintech: two more minutes on the appeals", "Failed", "no", null, "0:23:01", "The captions drop her name, but the answer in her place is no.", [], {}],
+ ["1121", "martin", "Martin’s appeal: could the Executive Committee suspend him?", "Chair upheld", "abstain", null, "0:25:01", "No count was read out.", [], {}],
+ ["1121", "martin", "Martin’s appeal: he had been denied access to prepare his defense", "Chair upheld", "abstain", null, "0:33:04", "Martin asked for the trial to be put off until he had access again.", [["Austin Martin", "0:32:00", "I have had no chance to prepare a defense"]], {}],
+ ["1121", "martin", "Appeal: the Region 1 state chairs should have had notice of the trial", "Chair upheld 15-2", "yes", null, "0:43:03", "", [["Alfa Shaw", "0:41:00", "no effort to include them in the process I think is highly irregular."]], {}],
+ ["1121", "martin", "Remove Martin from the meeting", "Passed 9-7-1", "no", null, "0:51:01", "In August and September she had voted to put him out of a meeting. This time she voted no, as did Feintech, Knebel, Phillips, Robson, Shaw and Thompson.", [["Austin Martin", "0:50:00", "you're kicking me out of my own trial, Mr. Chair, for no reason but your own bias."]], {}],
+ ["1121", "martin", "Adopt the trial agenda", "Passed 14-2-1", "no", null, "0:54:02", "She first answered aye, then no when her name was called again. The announced count only adds up with her as a no.", [], {}],
+ ["1121", "martin", "Adjourn the trial to December 1", "Passed 14-1-2", "yes", null, "0:58:01", "", [], {}],
+ ["1121", "martin", "Adopt the trial procedures and ratify Martin’s suspension", "Passed 15-1-2", "abstain", null, "1:04:06", "", [], {}],
+ ["1201", "martin", "Appeal: Martin’s removal on November 21 needed two-thirds", "Chair upheld 13-2-1", "yes", null, "0:20:06", "She had voted against that removal, but backed the chair’s ruling that a majority was enough.", [], {}],
+ ["1201", "martin", "Appeal: the trial rules were adopted at a meeting not called for them", "Chair upheld 13-2-1", "yes", null, "0:31:07", "", [], {}],
+ ["1201", "martin", "Appeal: the Executive Committee had no power to suspend Martin", "Chair upheld 13-2-1", "yes", null, "0:39:00", "She had abstained on the same question on November 21.", [], {}],
+ ["1201", "martin", "Guilty? Charge I, Specification 1", "Guilty 15-2-1", "yes", null, "2:54:03", "", [], {}],
+ ["1201", "martin", "Guilty? Charge I, Specification 2", "Guilty 16-2", "yes", null, "3:05:08", "", [], {}],
+ ["1201", "martin", "Guilty? Charge I, Specification 3", "Guilty 14-2-2", "yes", null, "3:15:12", "", [], {}],
+ ["1201", "martin", "Guilty? Charge I: attacks on fellow board members", "Guilty 16-2", "yes", null, "3:20:00", "", [], {}],
+ ["1201", "martin", "Guilty? Charge II, Specification 1", "Guilty 15-2-1", "yes", null, "3:27:04", "", [], {}],
+ ["1201", "martin", "Guilty? Charge II: endorsing non-Libertarian candidates", "Guilty 16-2", "yes", null, "3:32:06", "The captions drop her name, but the answer in her place is yes, and the two no votes were Feintech and Shaw.", [], {}],
+ ["1201", "martin", "Guilty? Charge III, Specification 1: his messages to John Ponty", "Guilty 10-6-2", "no", null, "3:40:03", "She had voted no on this one in October too.", [["Alfa Shaw", "3:35:01", "I do not believe you can possibly bring a charge that's associated with a supposed victim that is a fictitious name."]], {}],
+ ["1201", "martin", "Guilty? Charge III, Specification 2: the “Antifa agitator” post", "Guilty 16-2", "yes", null, "3:51:05", "", [["Mr. Thompson", "3:51:05", "Assaulting women is bad."]], {}],
+ ["1201", "martin", "Two more minutes on Charge III, Specification 3", "Failed", "no", null, "3:58:00", "", [], {}],
+ ["1201", "martin", "Guilty? Charge III, Specification 3: a post colleagues read as a threat", "Guilty 15-3", "no", null, "4:02:02", "She had voted yes on this specification in October. At the trial she was one of three no votes, and gave no reason in the roll call.", [], {}],
+ ["1201", "martin", "Guilty? Charge III, Specification 4", "Guilty 16-2", "yes", null, "4:07:00", "", [], {}],
+ ["1201", "martin", "Guilty? Charge III, Specification 5: the “room at Guantanamo” poll", "Guilty 15-3", "yes", null, "4:12:00", "", [], {}],
+ ["1201", "martin", "More time on Charge III", "Failed", "no", null, "4:18:02", "", [], {}],
+ ["1201", "martin", "Guilty? Charge III: harassment", "Guilty 16-2", "yes", null, "4:21:00", "", [], {}],
+ ["1201", "martin", "Guilty? Charge IV, Specification 1: offering to resign his seat in return for donations", "Guilty 16-2", "yes", null, "4:29:00", "", [], {}],
+ ["1201", "martin", "Guilty? Charge IV: breach of the duty of loyalty", "Guilty 16-2", "yes", null, "4:34:00", "", [], {}],
+ ["1201", "martin", "End debate on Feintech’s last appeal", "Failed 11-6-1 (two-thirds needed)", "no", null, "4:41:01", "", [], {}],
+ ["1201", "martin", "Feintech’s appeal: can the board remove a region’s representative?", "Chair upheld 15-2", "yes", null, "4:49:01", "The chair relied on the Region 1 agreement. She had abstained when the board’s power was questioned in October and November.", [], {}],
+ ["1201", "martin", "Feintech’s amendment: “suggest” to the Region 1 chairs, not “instruct,” that Martin not be reappointed", "Failed 4-12-1", "abstain", null, "4:57:09", "", [], {}],
+ ["1201", "martin", "Remove Austin Martin from office", "Passed 14-4 (two-thirds needed)", "no", null, "5:00:05", "After voting guilty on all four charges, she voted against removing him, and gave no reason in the roll call. Feintech and Shaw also voted no; Robson abstained, which the chair counted as a no.", [["Ms. Feintech", "5:00:05", "No, I believe in region one's rights."]], {}],
+ ["1205", "other", "Adopt the 2027 budget", "Passed 14-2-1", "yes", null, "1:28:05", "", [], {"tag": "Money"}],
+ ["1205", "other", "Allow up to $40,000 for a 2028 convention deposit", "Failed 7-8-2", "no", null, "1:49:02", "", [], {"tag": "Money"}],
+ ["1206", "other", "Resolution aimed at the Mises PAC", "Passed 10-5-2", "alt", null, "0:43:00", "He spoke against it for the region.", [["Travis Bost, her alternate", "0:27:00", "Uh so we would be voting against this motion."]], {"tag": "Resolutions", "ans": "No"}],
+ ["1206", "other", "Censure the Libertarian Party of Tennessee", "Passed 9-5-3", "alt", null, "1:10:00", "She ceded this item to him.", [["Travis Bost, her alternate", "1:04:01", "Region 5 does not believe this is uh worth the time of the LNC."]], {"tag": "Affiliates", "ans": "No"}],
+ ["1206", "other", "Hogarth’s motion: expect every board member to give or raise money for the party", "Passed 12-3-2", "yes", null, "1:55:00", "A version of it as a budget line had lost on a voice vote the day before.", [["Susan Hogarth", "1:53:01", "I think it's very important that we do it before the first of the year.", 1]], {"tag": "Money"}],
+ ["mail", "other", "Resolution backing Oxnard councilman Aaron Starr (August 6)", "Passed 16-0-1, one not voting", "alt", null, "0:00:01", "The results list Bost’s vote for the region.", [], {"tag": "Resolutions", "ans": "Yes", "th": "https://groups.google.com/g/lnc-public/c/qMD_quthJx8"}],
+ ["mail", "other", "Resolution against federal control of elections (August 31)", "Failed 9-5-1, three not voting (three-quarters needed)", "yes", null, "0:00:02", "She sponsored it.", [], {"tag": "Resolutions", "th": "https://groups.google.com/g/lnc-public/c/S2Bk6n2XiJ8"}],
+ ["mail", "other", "Rules for a public email list (September 12)", "Passed 15-2-0, one not voting", "yes", null, "0:00:03", "She co-sponsored it.", [], {"tag": "Open Records", "th": "https://groups.google.com/g/lnc-public/c/pKAgI1p-hYA"}],
+ ["mail", "martin", "Revoke Martin’s ability to post through the public list’s forwarder (September 30)", "Passed 12-2-0, four not voting", "yes", null, "0:00:04", "The secretary would forward his official business instead.", [], {"th": "https://groups.google.com/g/lnc-public/c/GJ7_kC9zWJs"}],
+ ["mail", "other", "Restore public access to the address that reaches the whole LNC (October 27)", "Failed 8-10-0", "yes", null, "0:00:05", "", [], {"tag": "Open Records", "th": "https://groups.google.com/g/lnc-public/c/Gl8glCz9pQA"}],
+ ["mail", "other", "Resolution to abolish the Bureau of Indian Affairs (November 6)", "Result not found", "yes", null, "0:00:06", "She co-sponsored it.", [], {"tag": "Resolutions", "th": "https://groups.google.com/g/lnc-public/c/kA7o4BD2-pw"}]
 ];
-const LABEL={yes:'Yes',no:'No',abstain:'Abstain',nota:'NOTA'};
-const LONG={yes:'Yes',no:'No',abstain:'Abstained',nota:'None of the above'};
+const LABEL={yes:'Yes',no:'No',abstain:'Abstain',nota:'NOTA',pick:'Ballot',alt:'Alternate'};
+const LONG={yes:'Yes',no:'No',abstain:'Abstained',nota:'None of the above',pick:'Named candidates',alt:'Cast by her alternate'};
 const secs=t=>t.split(':').reduce((a,b)=>a*60+ +b,0);
 const yt=(vid,t)=>`https://www.youtube.com/watch?v=${vid}&t=${secs(t)}s`;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ICON={doc:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l6 6v14H6zM13 3.5V9h5.5"/></svg>',play:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l14 8-14 8z"/></svg>'};
 const meetOf=id=>MEET.find(m=>m.id===id);
-const votes=V.map((r,i)=>({n:i+1,m:r[0],t:r[1],motion:r[2],res:r[3],v:r[4],pg:r[5],time:r[6],ctx:r[7],q:r[8]}));
-votes.forEach(o=>{o.spoke=o.q.some(q=>q[3]);o.text=(o.motion+' '+o.res+' '+o.ctx+' '+o.q.map(q=>q[0]+' '+q[2]).join(' ')).toLowerCase()});
+const order=r=>MEET.findIndex(m=>m.id===r[0])*1e5+secs(r[6]);
+const votes=V.sort((a,b)=>order(a)-order(b)).map((r,i)=>({n:i+1,m:r[0],t:r[1],motion:r[2],res:r[3],v:r[4],pg:r[5],time:r[6],ctx:r[7],q:r[8],x:r[9]||{}}));
+const how=o=>o.v==='alt'?`Travis Bost, her alternate, voted ${o.x.ans.toLowerCase()}`:o.v==='pick'?`She voted for ${o.x.pick}`:`Her vote: ${LONG[o.v]}`;
+const chip=o=>o.v==='alt'?`Bost: ${o.x.ans}`:LABEL[o.v];
+const tagOf=o=>o.t==='nh'?'New Hampshire':o.t==='martin'?'Martin':o.x.tag;
+votes.forEach(o=>{o.spoke=o.q.some(q=>q[3]);o.text=(tagOf(o)+' '+(o.v==='alt'||o.v==='pick'?how(o)+' ':'')+o.motion+' '+o.res+' '+o.ctx+' '+o.q.map(q=>q[0]+' '+q[2]).join(' ')).toLowerCase()});
 
 // Tiles
 const count=v=>votes.filter(o=>v==='all'||o.v===v).length;
-for(const k of ['all','yes','no','abstain','nota']) document.getElementById('n-'+k).dataset.to=count(k);
+for(const k of ['all','yes','no','abstain','nota','pick','alt']) document.getElementById('n-'+k).dataset.to=count(k);
 document.getElementById('c-all').textContent=votes.length;
 document.getElementById('c-nh').textContent=votes.filter(o=>o.t==='nh').length;
 document.getElementById('c-martin').textContent=votes.filter(o=>o.t==='martin').length;
+document.getElementById('c-other').textContent=votes.filter(o=>o.t==='other').length;
 
 // Own words
-const WORDS=[[6,0,'August 2, on the affiliate-petition rule. Her one stated reason for a vote.'],[37,1,'October 20, abstaining on Martin’s appeal.'],[3,0,'July 5, the question she asked before voting on the Judicial Committee’s rules.'],[30,1,'October 20, voting yes on the Guantanamo-poll charge.']];
-document.getElementById('words').innerHTML=WORDS.map(([n,qi,c])=>{const o=votes[n-1],q=o.q.filter(x=>x[3])[qi]||o.q.find(x=>x[3]);const m=meetOf(o.m);
+const WORDS=[["0802", "1:56:17", "I think changing", "August 2, on the affiliate-petition rule, during the search for a new New Hampshire affiliate."], ["1020", "2:18:43", "as my alternate", "October 20, abstaining on Martin’s appeal."], ["1020", "1:39:32", "I don't have", "October 20, voting yes on the Guantanamo-poll charge."], ["0705", "1:31:41", "I do think a budget", "July 5, against swapping the budget meeting for one tied to a campaign."], ["0913", "3:53:15", "We should", "September 13, her whole case for publishing the data breach documents."], ["1206", "1:53:01", "I think it's very", "December 6, on her motion that board members give or raise money."]];
+document.getElementById('words').innerHTML=WORDS.map(([mid,t,a,c])=>{const q=votes.filter(o=>o.m===mid).flatMap(o=>o.q).find(x=>x[3]&&x[1]===t&&x[2].startsWith(a));const m=meetOf(mid);
   return `<a class="word" href="${yt(m.vid,q[1])}" target="_blank" rel="noopener"><q>${esc(q[2])}</q><span class="ctx">${esc(c)}</span><span class="go">Watch at ${q[1]} ↗</span></a>`}).join('');
 
 // Meetings
@@ -376,16 +494,16 @@ const host=document.getElementById('meetings');
 host.innerHTML=MEET.map(m=>{const vs=votes.filter(o=>o.m===m.id);return `
 <section class="shell meet reveal" data-m="${m.id}" aria-labelledby="m-${m.id}">
  <div class="core glow">
-  <div class="mhead"><div><div class="when" id="m-${m.id}">${m.when}, 2026</div><div class="what">${esc(m.what)} · ${vs.length} roll call${vs.length>1?'s':''}</div></div>
-   <div class="links">${m.draft?'<span class="draft">Draft minutes</span>':''}<a class="btn" href="${MIN[m.id].replace(/#page=$/,'')}" target="_blank" rel="noopener">${ICON.doc}Minutes</a><a class="btn" href="https://www.youtube.com/watch?v=${m.vid}" target="_blank" rel="noopener">${ICON.play}Video</a></div></div>
-  <p class="mnote">${esc(m.note)}</p>
+  <div class="mhead"><div><div class="when" id="m-${m.id}">${m.when}, 2026</div><div class="what">${esc(m.what)} · ${vs.length} vote${vs.length>1?'s':''}</div></div>
+   <div class="links">${m.draft?'<span class="draft">Draft minutes</span>':m.cap?'<span class="draft">From captions</span>':''}${MIN[m.id]?`<a class="btn" href="${MIN[m.id].replace(/#page=$/,'')}" target="_blank" rel="noopener">${ICON.doc}Minutes</a>`:''}${m.vid?`<a class="btn" href="https://www.youtube.com/watch?v=${m.vid}" target="_blank" rel="noopener">${ICON.play}Video</a>`:''}</div></div>
+  <p class="mnote">${esc(m.note)}${m.cap?' No minutes found yet: votes and counts here are read from the video’s automatic captions.':''}</p>
   <div class="votes">${vs.map(o=>`
    <details class="vote" id="vote-${o.n}" data-t="${o.t}" data-v="${o.v}">
-    <summary><span class="idx">${o.n}</span><span class="motion"><span class="tag">${o.t==='nh'?'New Hampshire':'Martin'}</span>${esc(o.motion)}${o.spoke?'<span class="said">• she spoke</span>':''}<span class="res">${esc(o.res)}</span></span><span class="chip v-${o.v}" title="Her vote: ${LONG[o.v]}">${LABEL[o.v]}</span></summary>
+    <summary><span class="idx">${o.n}</span><span class="motion"><span class="tag">${tagOf(o)}</span>${esc(o.motion)}${o.spoke?'<span class="said">• she spoke</span>':''}<span class="res">${esc(o.res)}</span></span><span class="chip v-${o.v}" title="${esc(how(o))}">${chip(o)}</span></summary>
     <div class="body">
-     ${o.ctx?`<p>${esc(o.ctx)}</p>`:`<p class="inf">No discussion of note in the five minutes before; the items in this run were two minutes each.</p>`}
+     ${o.v==='pick'||o.v==='alt'?`<p><b>${esc(how(o))}.</b></p>`:''}${o.ctx?`<p>${esc(o.ctx)}</p>`:o.m==='1020'&&o.t==='martin'?`<p class="inf">No discussion of note in the five minutes before; the items in this run were two minutes each.</p>`:''}
      ${o.q.map(q=>`<blockquote${q[3]?' class="her"':''}><q>${esc(q[2])}</q><cite>${esc(q[0])}, <a href="${yt(m.vid,q[1])}" target="_blank" rel="noopener">${q[1]}</a></cite></blockquote>`).join('')}
-     <div class="links"><a class="btn" href="${MIN[m.id]}${o.pg}" target="_blank" rel="noopener">${ICON.doc}Minutes, page ${o.pg}</a><a class="btn" href="${yt(m.vid,o.time)}" target="_blank" rel="noopener">${ICON.play}${o.n===1?'Roll call':'Her vote'} at ${o.time}</a></div>
+     <div class="links">${o.x.th?`<a class="btn" href="${o.x.th}" target="_blank" rel="noopener">${ICON.doc}The ballot on the LNC public list</a>`:`${o.pg?`<a class="btn" href="${MIN[m.id]}${o.pg}" target="_blank" rel="noopener">${ICON.doc}Minutes, page ${o.pg}</a>`:''}<a class="btn" href="${yt(m.vid,o.time)}" target="_blank" rel="noopener">${ICON.play}${o.x.at||(o.motion.startsWith('Disaffiliate')?'Roll call':o.v==='alt'?'The vote':'Her vote')} at ${o.time}</a>`}</div>
     </div>
    </details>`).join('')}
   </div>
@@ -394,9 +512,9 @@ host.innerHTML=MEET.map(m=>{const vs=votes.filter(o=>o.m===m.id);return `
 
 // Beads
 const beads=document.getElementById('beads');
-beads.innerHTML=votes.map((o,i)=>`<button class="bead v-${o.v}${i&&votes[i-1].m!==o.m?' gap':''}" data-n="${o.n}" aria-label="Vote ${o.n}: ${esc(o.motion)}. Her vote: ${LONG[o.v]}"></button>`).join('');
+beads.innerHTML=votes.map((o,i)=>`<button class="bead v-${o.v}${i&&votes[i-1].m!==o.m?' gap':''}" data-n="${o.n}" aria-label="Vote ${o.n}: ${esc(o.motion)}. ${esc(how(o))}"></button>`).join('');
 const tip=document.getElementById('tip');
-const showTip=(el,o)=>{const m=meetOf(o.m);tip.innerHTML=`<b>${m.when} · ${LONG[o.v]}</b>${esc(o.motion)}`;const r=el.getBoundingClientRect();
+const showTip=(el,o)=>{const m=meetOf(o.m);tip.innerHTML=`<b>${m.when} · ${o.v==='alt'?chip(o):LONG[o.v]}</b>${esc(o.motion)}`;const r=el.getBoundingClientRect();
   tip.style.opacity=1;const w=tip.offsetWidth;tip.style.left=Math.max(8,Math.min(innerWidth-w-8,r.left+r.width/2-w/2))+'px';tip.style.top=(r.top-tip.offsetHeight-10<8?r.bottom+10:r.top-tip.offsetHeight-10)+'px'};
 const hideTip=()=>{tip.style.opacity=0};
 beads.addEventListener('pointerover',e=>{const b=e.target.closest('.bead');if(b)showTip(b,votes[b.dataset.n-1])});
