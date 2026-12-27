@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Susan Hogarth's LNC Votes, 2026</title>
-<meta name="claude:search" content="A one-page voting record of an LNC regional representative's 2026 votes: the New Hampshire disaffiliation, the discipline and trial of Austin Martin, and everything else. Each vote links to its page in the minutes, the moment in the meeting video or the email ballot. Cream and navy editorial look with a cursor-following glow, a strip of vote beads and filters.">
+<meta name="claude:search" content="A one-page voting record of an LNC regional representative's 2026 votes: the New Hampshire disaffiliation, the discipline and trial of Austin Martin, and everything else. Each vote links to its page in the minutes, the moment in the meeting video or the email ballot. Cream and navy editorial look with a strip of vote beads and filters.">
 <meta name="description" content="Susan Hogarth's recorded votes on the LNC in 2026: New Hampshire, Austin Martin and everything else, each linked to the minutes, the meeting video or the email ballot.">
 <link rel="canonical" href="https://sc-liberty-net.github.io/hogarth-votes/">
 <meta property="og:type" content="article">
@@ -60,9 +60,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .eyebrow::before{content:"";width:.4rem;height:.4rem;border-radius:50%;background:currentColor}
 .shell{border-radius:1.75rem;padding:.375rem;background:var(--shell);box-shadow:inset 0 0 0 1px var(--shellring),var(--lift)}
 .core{position:relative;border-radius:calc(1.75rem - .375rem);background:var(--card);padding:clamp(1.25rem,2.6vw,2.25rem);display:grid;gap:1rem;align-content:start;box-shadow:var(--edge);overflow:hidden}
-.glow::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .5s var(--ease);
-  background:radial-gradient(420px circle at var(--x,50%) var(--y,50%),rgba(226,177,60,.13),transparent 60%)}
-.glow:hover::before{opacity:1}
 .core>*{position:relative}
 
 /* Hero */
@@ -70,7 +67,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
   box-shadow:inset 0 1px 0 rgba(255,255,255,.12)}
 :root:not([data-theme=light]) .hero .core{background-color:light-dark(var(--navy),var(--night))}
 .hero .shell,.hero.shell{background:rgba(19,33,60,.14);box-shadow:inset 0 0 0 1px light-dark(rgba(19,33,60,.2),rgba(226,177,60,.22)),var(--lift)}
-.hero .spot{position:absolute;inset:0;pointer-events:none;background:radial-gradient(560px circle at var(--mx,80%) var(--my,10%),rgba(226,177,60,.18),transparent 55%);transition:background .2s linear}
 .hero .eyebrow{color:var(--gold);background:rgba(226,177,60,.1);box-shadow:inset 0 0 0 1px rgba(226,177,60,.28)}
 .hero .lede{font-size:clamp(1rem,1.4vw,1.15rem);color:var(--mist);max-width:62ch}
 .hero .lede b{color:var(--gold);font-weight:600}
@@ -191,7 +187,6 @@ footer{font-size:.8rem;color:var(--muted);text-align:center;padding-top:1rem}
 <main>
   <header class="shell hero" id="top">
     <div class="core">
-      <div class="spot" aria-hidden="true"></div>
       <span class="eyebrow">LNC Votes · 2026</span>
       <h1>How Susan Hogarth Voted on the LNC</h1>
       <p class="lede">Hogarth represented Region 5 on the Libertarian National Committee from the May 2026 convention until December, when, <a href="https://groups.google.com/g/lnc-public/c/0YI_zhB2Zrk" target="_blank" rel="noopener">by her account</a>, the region’s state chairs voted 4–2 to remove her. She voted <b>against disaffiliating</b> the New Hampshire party and never voted for either group that sought to replace it. She voted to find Austin Martin <b>guilty on all four charges</b>, then voted <b>against removing him from office</b>.</p>
@@ -212,7 +207,7 @@ footer{font-size:.8rem;color:var(--muted);text-align:center;padding-top:1rem}
   </header>
 
   <section class="shell reveal" aria-labelledby="h-words">
-    <div class="core glow">
+    <div class="core">
       <span class="eyebrow">In Her Own Words</span>
       <h2 id="h-words">She rarely explained her votes</h2>
       <p>On New Hampshire and Martin, Hogarth gave a reason for her vote only twice in the recordings from May to October. These are lines she spoke before or during votes on this page.</p>
@@ -501,7 +496,7 @@ document.getElementById('words').innerHTML=WORDS.map(([mid,t,a,c])=>{const q=vot
 const host=document.getElementById('meetings');
 host.innerHTML=MEET.map(m=>{const vs=votes.filter(o=>o.m===m.id);return `
 <section class="shell meet reveal" data-m="${m.id}" aria-labelledby="m-${m.id}">
- <div class="core glow">
+ <div class="core">
   <div class="mhead"><div><div class="when" id="m-${m.id}">${m.when}, 2026</div><div class="what">${esc(m.what)} · ${vs.length} vote${vs.length>1?'s':''}</div></div>
    <div class="links">${m.draft?'<span class="draft">Draft minutes</span>':m.cap?'<span class="draft">From captions</span>':''}${MIN[m.id]?`<a class="btn" href="${MIN[m.id].replace(/#page=$/,'')}" target="_blank" rel="noopener">${ICON.doc}Minutes</a>`:''}${m.vid?`<a class="btn" href="https://www.youtube.com/watch?v=${m.vid}" target="_blank" rel="noopener">${ICON.play}Video</a>`:''}</div></div>
   <p class="mnote">${esc(m.note)}${m.cap?' No minutes found yet: votes and counts here are read from the video’s automatic captions.':''}</p>
@@ -556,10 +551,8 @@ const nums=document.querySelectorAll('.tile .num');
 const run=()=>{for(const el of nums){const to=+el.dataset.to;if(calm.matches){el.textContent=to;continue}const t0=performance.now();const step=t=>{const p=Math.min(1,(t-t0)/1100);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)}};
 run();
 
-// Cursor: hero spotlight, card glow, tilt
+// Quote cards tilt toward the cursor
 const hero=document.querySelector('.hero .core');
-hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();hero.style.setProperty('--mx',(e.clientX-r.left)+'px');hero.style.setProperty('--my',(e.clientY-r.top)+'px')});
-document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.glow');if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty('--x',(e.clientX-r.left)+'px');c.style.setProperty('--y',(e.clientY-r.top)+'px')});
 for(const w of document.querySelectorAll('.word')){w.addEventListener('pointermove',e=>{if(calm.matches||e.pointerType!=='mouse')return;const r=w.getBoundingClientRect();w.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*8+'deg');w.style.setProperty('--rx',(.5-(e.clientY-r.top)/r.height)*8+'deg')});
   w.addEventListener('pointerleave',()=>{w.style.removeProperty('--rx');w.style.removeProperty('--ry')})}
 
